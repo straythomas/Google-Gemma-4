@@ -1,0 +1,40 @@
+# .gitignore-mal for G0 / desktop-tutorial-arbeidskopier
+# Kopier innholdet til .gitignore i arbeidskopien (ALDRI i ARCHIVE_*-mapper).
+# Formål: ingen hemmeligheter, state eller løpende logger skal noensinne committes.
+
+# --- Hemmeligheter (aldri i repo) ---
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_rsa.*
+*credential*
+*secret*
+*password*
+common.ini            # kan inneholde konto-/profilverdier
+
+# --- State (løpende skriving) ---
+state/
+*.state
+*.pid
+
+# --- Løpende logger ---
+logs/
+*.log
+signal_log.jsonl
+cascade_internal_bot.jsonl
+aurum_live.log
+shadow_logs/
+
+# --- Binære artefakter (bruk Git LFS eller hold utenfor repo; SHA256 i manifest) ---
+*.pt
+checkpoints/
+data/verified/
+
+# --- Div. ---
+__pycache__/
+*.pyc
+.venv/
